@@ -278,6 +278,33 @@ body.elementor-page-42 footer {
   }
 
 }
+@media (max-width: 767px) {
+
+  #hero::after {
+    left: 50% !important;
+  }
+
+}
+/* ===== MOBIL ===== */
+@media (max-width: 767px) {
+
+  /* Centrer pil under hero */
+  #hero::after {
+    left: 50% !important;
+  }
+
+  /* Fjern laptop-animationer på mobil */
+  .laptop,
+  .laptop.left,
+  .laptop.right {
+    animation: none !important;
+    animation-timeline: none !important;
+    animation-range: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+}
 
 
 
