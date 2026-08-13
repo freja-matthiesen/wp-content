@@ -269,7 +269,15 @@ body.page-id-42 footer,
 body.elementor-page-42 footer {
   display: none !important;
 }
+/* ===== MOBIL ===== */
+@media (max-width: 767px) {
 
+  /* Centrer pil under hero KUN på mobil */
+  #hero::after {
+    left: 50% !important;
+  }
+
+}
 
 
 
